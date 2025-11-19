@@ -1,0 +1,14 @@
+# Laravel
+laravelback/vendor/
+laravelback/storage/*.key
+laravelback/.env
+
+# Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/.env.local
+
+# Sistem
+.DS_Store
+.idea/
+.vscode/
